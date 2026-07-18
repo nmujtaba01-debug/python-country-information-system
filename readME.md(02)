@@ -1,0 +1,165 @@
+# 🌍 Country Information System
+
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
+![Status](https://img.shields.io/badge/Status-Completed-success)
+![Project](https://img.shields.io/badge/Level-Beginner-orange)
+
+A beginner-friendly Python project that manages and analyzes country information using Python fundamentals such as functions, loops, lists, dictionaries, and conditional statements.
+
+This project was built as part of my Python learning journey and portfolio development.
+
+---
+
+# 📖 About the Project
+
+The Country Information System is a console-based Python application that stores information about different countries and performs basic data analysis.
+
+The project demonstrates how real-world data can be organized using dictionaries inside lists and processed using reusable functions.
+
+---
+
+# ✨ Features
+
+- 🌍 Display all countries
+- 🔍 Search country by name
+- 📈 Highest population country
+- 📉 Lowest population country
+- 👥 Total population
+- 📊 Average population
+- 🌏 Display countries by continent
+
+---
+
+# 📸 Project Preview
+
+### Program Output
+
+![Country Information System](images/output.png)
+
+---
+
+# 🛠 Technologies Used
+
+- Python 3
+
+---
+
+# 📚 Concepts Practiced
+
+- Variables
+- Lists
+- Dictionaries
+- Functions
+- Parameters
+- Arguments
+- For Loops
+- Conditional Statements
+- Comparison Algorithms
+- Data Analysis
+- Code Reusability
+
+---
+
+# 📂 Dataset
+
+The project currently stores information about
+
+- 🇮🇳 India
+- 🇯🇵 Japan
+- 🇦🇺 Australia
+- 🇧🇷 Brazil
+- 🇨🇳 China
+- 🇩🇪 Germany
+
+Each country contains
+
+- Country Name
+- Capital
+- Population
+- Continent
+
+---
+
+# 💡 Functions Included
+
+| Function | Purpose |
+|----------|---------|
+| `title()` | Displays the project title |
+| `show_all_countries()` | Displays all countries |
+| `search_country()` | Searches a country |
+| `highest_population()` | Finds highest population |
+| `lowest_population()` | Finds lowest population |
+| `total_population()` | Calculates total population |
+| `average_population()` | Calculates average population |
+| `countries_by_continent()` | Displays countries of a selected continent |
+
+---
+
+# 🎯 Learning Outcomes
+
+Through this project I learned how to
+
+- Build reusable Python functions
+- Work with lists of dictionaries
+- Search through datasets
+- Compare values to find maximum and minimum
+- Calculate totals and averages
+- Organize code into reusable modules
+- Improve logical thinking
+
+---
+
+# 📂 Project Structure
+
+```text
+python-country-information-system
+│
+├── country_information_system.py
+├── README.md
+└── images
+    └── output.png
+```
+
+---
+
+# 🚀 Future Improvements
+
+In future versions I plan to add
+
+- Interactive menu
+- User input
+- Add new country
+- Delete country
+- Update country information
+- File handling
+- Data persistence
+
+---
+
+# 👨‍💻 Author
+
+## Nazarat Mujtaba
+
+Geography Graduate
+
+Currently Learning
+
+- Python
+- SQL
+- GIS Programming
+- Remote Sensing
+- Artificial Intelligence
+
+GitHub
+
+https://github.com/nmujtaba01-debug
+
+---
+
+# 📜 License
+
+This project is open-source and created for educational and portfolio purposes.
+
+---
+
+⭐ If you like this project, feel free to star the repository.
